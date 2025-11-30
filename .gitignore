@@ -1,0 +1,20 @@
+# Virtual env
+.venv/
+venv/
+
+# Model weights
+vit5-instruction-tuned/
+*.bin
+*.safetensors
+
+# Python stuff
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VSCode
+.vscode/
+
+# Streamlit cache
+.streamlit/
